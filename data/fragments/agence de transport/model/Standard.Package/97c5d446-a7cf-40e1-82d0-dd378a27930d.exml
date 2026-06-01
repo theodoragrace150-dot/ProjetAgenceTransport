@@ -1,0 +1,44 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="agence de transport" version="4">
+  <OBJECT>
+    <ID name="agence de transport" mc="Standard.Package" uid="97c5d446-a7cf-40e1-82d0-dd378a27930d"/>
+    <PID name="agence de transport" mc="Standard.Project" uid="9eb834e9-279d-4133-8e58-a933e5ea7894"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[agence de transport]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedBehavior">
+        <COMPID name="Interaction" mc="Standard.Interaction" uid="a3064e1e-a275-46c6-9a07-186762df1d35"/>
+      </COMP>
+      <COMP relation="OwnedElement">
+        <COMPID name="client" mc="Standard.Actor" uid="3abd1df5-d8fa-48f4-ad2f-fbc6f8def67f"/>
+        <COMPID name="Administrateur" mc="Standard.Actor" uid="5a2def9e-132f-4711-a5fe-4940e26f8205"/>
+        <COMPID name="Acheter ticket " mc="Standard.UseCase" uid="fe00e415-4289-46d3-a2a9-0ac14bd75e2a"/>
+        <COMPID name="Reserver ticket" mc="Standard.UseCase" uid="c7fa89c6-0695-458f-a669-905e9ee5f506"/>
+        <COMPID name="Ajouter agence " mc="Standard.UseCase" uid="3eb8c23b-2b19-4745-82e0-56c7bd42e538"/>
+        <COMPID name="Consulter agences" mc="Standard.UseCase" uid="2c7b9477-76b8-490b-996c-8cff8777e285"/>
+        <COMPID name="Recherches trajet" mc="Standard.UseCase" uid="c564fb0d-93a5-4bbd-87e1-29653df0299e"/>
+        <COMPID name="Gerer bus" mc="Standard.UseCase" uid="12c6a47e-02f6-4a24-983a-6b26a9eba8cf"/>
+        <COMPID name="Modifier trajet" mc="Standard.UseCase" uid="fd2c9c7d-27a0-49cb-a64a-430f868fc9e0"/>
+        <COMPID name="client" mc="Standard.Class" uid="4b3c92af-7048-4388-a2f0-262b1b48eb38"/>
+        <COMPID name="Agence" mc="Standard.Class" uid="03052c89-0ff6-426d-8104-0c020ffda01c"/>
+        <COMPID name="Ligne" mc="Standard.Class" uid="da2ee1fc-b3ed-44be-a820-1efd2b05f842"/>
+        <COMPID name="ticket" mc="Standard.Class" uid="6022c243-e96e-4903-b817-ab6710ea39a4"/>
+        <COMPID name="bus" mc="Standard.Class" uid="f439da43-06ae-439d-b169-0d6201a4c34a"/>
+        <COMPID name="Répertoire" mc="Standard.Artifact" uid="2a8cdf66-075a-4103-b6f2-8e11e88fcf46"/>
+        <COMPID name="Paiement" mc="Standard.Class" uid="e66fda77-6c2d-4f83-92b5-9a62e90afbfa"/>
+        <COMPID name="Reservation" mc="Standard.Class" uid="54bf3873-11a1-4657-b0c0-36f804dbdd22"/>
+      </COMP>
+      <COMP relation="Product">
+        <COMPID name="Diagramme de cas d'utilisation agence de transport" mc="Standard.UseCaseDiagram" uid="1405c41d-da14-4d08-98e5-ba1d23569360"/>
+        <COMPID name="Diagramme de classe agence de transport" mc="Standard.ClassDiagram" uid="d166b0d7-db17-4078-980a-5474ddcbefff"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

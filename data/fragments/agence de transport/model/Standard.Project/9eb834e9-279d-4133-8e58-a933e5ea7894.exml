@@ -1,0 +1,20 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="agence de transport" version="4">
+  <OBJECT>
+    <ID name="agence de transport" mc="Standard.Project" uid="9eb834e9-279d-4133-8e58-a933e5ea7894"/>
+    <ATTRIBUTES>
+      <ATT name="ProjectContext"></ATT>
+      <ATT name="ProjectDescr"></ATT>
+      <ATT name="Name"><![CDATA[agence de transport]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="Model">
+        <COMPID name="agence de transport" mc="Standard.Package" uid="97c5d446-a7cf-40e1-82d0-dd378a27930d"/>
+      </COMP>
+      <COMP relation="DiagramRoot">
+        <COMPID name="agence de transport" mc="Infrastructure.DiagramSet" uid="11fc0fc2-1b78-461e-83be-cf86a398c3bb"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

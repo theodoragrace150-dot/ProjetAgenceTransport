@@ -1,0 +1,33 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Diagramme de séquence Interaction" version="4">
+  <OBJECT>
+    <ID name="Diagramme de séquence Interaction" mc="Standard.SequenceDiagram" uid="36df3d37-d2e0-435d-a88a-84a6af58eb7d"/>
+    <PID name="Interaction" mc="Standard.Interaction" uid="a3064e1e-a275-46c6-9a07-186762df1d35"/>
+    <ATTRIBUTES>
+      <ATT name="UiDataVersion">2</ATT>
+      <ATT name="UiData"><![CDATA[eJztU01PAjEQ/SvN3inognIADO4aYlzFgJp4IrN0wGI/sO0q++/tCqigEDRGL57avOmbeTN90ziaSUEe0ViuVTPYo5WAHLUa3XSCQ0c481BAXD7FZqDNmErNUHBNMymoxYcM1RAZh7EBSf3FaUNRoETl7Id4R/YXSDxHAiJhos3gtXolaDUujZ6icTlRIH1RAbnOXAwOfOwGRIYLNSoTIii3GuUl4QO173KBwUov+5/1stRni/eWDrVBOufuoC8COwSGbFnsZOZ6ONqxyoVPsWASnLk4PfUaX67FJdIpCLfWY3nezba+DQpwyLyMtZGdFxB5LJBiOqAYGEbXPoWEB2wUsvCwxPaxUqqGNVaCeh1K9SocwKhWx/SQbR+8AOvOlH5SCaQo1kT0neFq7MHyC7q1ES3wVEVaTrXlzv/A91NFd1wwg0WGhNtifItjIyPh6t7u/vx4HBt48nISyNGsui7c5rrXdWFzvqWiyOC3ZSXh76zK11h/bjTONjgi7tCkfXvSGxy3o7NOr3t9Ef+MSXZYv/ff9magd3ao/tvhr+xw1b38aR9sDD0DPNqRXw==]]></ATT>
+      <ATT name="PreviewData"><![CDATA[data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAVCAIAAAAmdTLBAAAAGElEQVR4nGP4TxlgGNU/qn9U/6j+EaofAB8cJiE1IQRUAAAAAElFTkSuQmCC]]></ATT>
+      <ATT name="JsStructure"></ATT>
+      <ATT name="Name"><![CDATA[Diagramme de séquence Interaction]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="Descriptor">
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Note" uid="901091d2-08b8-40bd-bb19-4e8bd5b19900"/>
+          <ATTRIBUTES>
+            <ATT name="Content"></ATT>
+            <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="description" mc="Infrastructure.NoteType" uid="00000000-0000-3e81-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>
